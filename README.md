@@ -8,7 +8,7 @@
 -  Моя цель — стать востребованным IT-специалистом и создавать крутые проекты.
 
   Мой стек технологий:
-- **Языки:** JavaScript, TypeScript, HTML, CSS.
+- **Языки:** JavaScript, TypeScript, HTML, CSS, 1С.
 - **Фреймворки и библиотеки:** React, React Router.
 - **Инструменты:** Vite, Git, GitHub, VS Code.
 
